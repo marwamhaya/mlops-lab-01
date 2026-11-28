@@ -1,0 +1,28 @@
+{
+  "run_id": "5bbdb8894bc84128899e61d759c815e8",
+  "version": "v2",
+  "trained_at_utc": "2026-11-28T11:18:01.123609+00:00",
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "model_file": "candidate.joblib",
+  "model_sha256": "81c1c45a24fe8590c8426c05f72456273df8894da33110e0869de4fb1bf8d2ee",
+  "data_sha256": "9478779040f25ef083d1ffcf665b7afe457c70436d1034a082bfabdc41f9f690",
+  "test_sha256": "0f785961795f83743af527311c254c940874b855e5408e631ed417a25e741075",
+  "features": [
+    "tenure_months",
+    "num_complaints",
+    "avg_session_minutes",
+    "plan_type",
+    "region"
+  ],
+  "target": "churn",
+  "threshold": 0.31,
+  "threshold_selected_on": "validation",
+  "validation_f1": 0.7215686274509804,
+  "baseline_class": 1,
+  "split_rows": {
+    "train": 720,
+    "validation": 180,
+    "test": 300
+  }
+}
