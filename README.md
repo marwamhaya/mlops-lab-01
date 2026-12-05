@@ -12,3 +12,5 @@ python src/generate_data.py
 python src/prepare_data.py
 python src/train.py
 ```
+
+Le workflow CI vérifie la syntaxe Python du projet.
